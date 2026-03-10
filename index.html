@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Ramesh Singh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="chatbot-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="avatar">
+                <img src="https://api.dicebear.com/7.x/micah/svg?seed=Ramesh&backgroundColor=b6e3f4" alt="Ramesh Singh">
+            </div>
+            <div class="user-info">
+                <h2>Ramesh Singh</h2>
+                <span class="status">Online (Typing slowly...)</span>
+            </div>
+            <button id="settingsBtn" class="settings-btn" aria-label="Settings">⚙️</button>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-area" id="chatArea">
+            <div class="message ramesh">
+                <div class="bubble">
+                    Namaste ji! I am Ramesh Singh. My son set this up for me. How are you doing today?
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type a message to Ramesh..." aria-label="Type message">
+            <button id="sendBtn" class="send-btn" aria-label="Send">Send</button>
+        </div>
+    </div>
+
+    <!-- API Key Modal -->
+    <div id="apiModal" class="modal">
+        <div class="modal-content">
+            <h3>Enter Gemini API Key</h3>
+            <p>To make Ramesh smarter, you can add a Gemini API key from Google AI Studio. Otherwise, he will use basic
+                offline responses.</p>
+            <input type="password" id="apiKeyInput" placeholder="AIzaSy...">
+            <button id="saveKeyBtn">Save Key</button>
+            <button id="closeModalBtn" class="close-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
